@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>快乐存档计划</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- P1 -->
+
+<div id="page1" class="page active">
+
+```
+<img src="images/1.png">
+
+<div class="overlay">
+
+    <h1>快乐存档计划</h1>
+
+    <button onclick="startProject()">
+        开始读取档案
+    </button>
+
+</div>
+```
+
+</div>
+
+<!-- P2 -->
+
+<div id="page2" class="page">
+
+```
+<img src="images/2.png">
+
+<div class="overlay">
+
+    <h2>请输入你的快乐代号</h2>
+
+    <input
+    id="nickname"
+    placeholder="输入昵称">
+
+    <button onclick="saveName()">
+        确认存档
+    </button>
+
+</div>
+```
+
+</div>
+
+<!-- P3 -->
+
+<div id="page3" class="page">
+
+```
+<img src="images/3.png">
+
+<div class="overlay">
+
+    <button onclick="showPage(4)">
+        进入快乐入口
+    </button>
+
+</div>
+```
+
+</div>
+
+<!-- P4 -->
+
+<div id="page4" class="page">
+
+```
+<img src="images/4.png">
+
+<div class="overlay">
+
+    <button onclick="showPage(5)">
+        下一页
+    </button>
+
+</div>
+```
+
+</div>
+
+<!-- P5 -->
+
+<div id="page5" class="page">
+
+```
+<img src="images/5.png">
+
+<div class="overlay">
+
+    <button onclick="showPage(6)">
+        下一页
+    </button>
+
+</div>
+```
+
+</div>
+<!-- P6 -->
+<div id="page6" class="page">
+
+<img src="images/6.png">
+
+<div class="overlay">
+
+<button onclick="showPage(7)">
+开始扫描快乐值
+</button>
+
+</div>
+
+</div>
+
+<!-- P7 -->
+<div id="page7" class="page">
+
+<img src="images/7.png">
+
+<div class="overlay">
+
+<h2 id="scanText">0%</h2>
+
+<div class="scan-line"></div>
+
+</div>
+
+</div>
+
+<!-- P8 -->
+<div id="page8" class="page">
+
+<img src="images/8.png">
+
+<div class="overlay">
+
+<button onclick="showPage(9)">
+继续
+</button>
+
+</div>
+
+</div>
+
+<!-- P9 -->
+<div id="page9" class="page">
+
+<img src="images/9.png">
+
+<div class="overlay">
+
+<div id="holdButton">
+    长按3秒唤醒快乐
+</div>
+
+</div>
+
+</div>
+
+<!-- P10 -->
+<div id="page10" class="page">
+
+<img src="images/10.png">
+
+<div class="overlay">
+
+<h2>快乐加载中...</h2>
+
+</div>
+
+</div>
+
+<!-- P11 -->
+<div id="page11" class="page">
+
+    <img src="images/11.png">
+
+    <div class="overlay">
+
+        <h2>AD钙奶快乐存档证书</h2>
+
+        <div id="resultName"></div>
+
+        <div id="resultHappy"></div>
+
+        <div id="resultChild"></div>
+
+        <div id="resultEnergy"></div>
+		
+		<button onclick="location.reload()">
+		重新测试
+		</button>
+
+    </div>
+
+</div>
+
+<button onclick="location.reload()">
+重新测试
+</button>
+
+</div>
+
+</div>
+<script src="script.js"></script>
+
+<audio id="bgm" loop>
+    <source src="music/bgm.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="bgm" loop>
+    <source src="music/bgm.mp3" type="audio/mpeg">
+</audio>
+
+<div id="musicBtn">🎵</div>
+
+</body>
+</html>
